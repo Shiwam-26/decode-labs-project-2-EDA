@@ -169,21 +169,32 @@ This project was completed as part of a **Data Analytics Internship at Decode La
 
 ---
 
-## 👤 Author
+# 👤 Author
 
-**Shiwam Kumar**
-Data Analytics Intern @ Decode Labs
+## **Shiwam Kumar**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Shiwam--26-181717?style=flat-square&logo=github)](https://github.com/Shiwam-26)
-[![Email](https://img.shields.io/badge/Email-shiwam808460@gmail.com-E040D0?style=flat-square)](mailto:shiwam808460@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=flat-square)](https://github.com/Shiwam-26/shiwam-portfolio)
+**Data Analytics Intern @ Decode Labs**
+
+<p align="left">
+  <a href="https://github.com/Shiwam-26">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/your-linkedin-profile">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="https://your-portfolio-link.com">
+    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-<div align="center">
+⭐ **If you found this project helpful, please consider giving it a star!**
 
-**⭐ If this project helped you, drop a star!**
-
-© 2026 Shiwam Kumar | Decode Labs Internship
-
-</div>
+© **2026 Shiwam Kumar** | **Decode Labs Internship**
