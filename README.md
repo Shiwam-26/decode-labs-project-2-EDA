@@ -164,14 +164,35 @@ This project was completed as part of my **Data Analytics Internship** at **Deco
 
 ## 👨‍💻 Author
 
-**Shiwam Kumar**
+---
 
-📧 Email: your-email@example.com
+# 👤 Author
 
-🔗 LinkedIn: https://linkedin.com/in/your-profile
+## **Shiwam Kumar**
 
-🔗 GitHub: https://github.com/Shiwam-26
+**Data Analytics Intern @ Decode Labs**
+
+<p align="left">
+  <a href="https://github.com/Shiwam-26">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/your-linkedin-profile">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="https://your-portfolio-link.com">
+    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
 
 ---
 
-## ⭐ If you found this project useful, don't forget to star the repository!
+⭐ **If you found this project helpful, please consider giving it a star!**
+
+© **2026 Shiwam Kumar** | **Decode Labs Internship**
+
