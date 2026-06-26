@@ -164,7 +164,7 @@ This project was completed as part of a **Data Analytics Internship at Decode La
 |---|---|
 | **Organization** | Decode Labs |
 | **Role** | Data Analytics Intern |
-| **Project No.** | Project 1 of the Internship |
+| **Project No.** | Project 2 of the Internship |
 | **Intern** | Shiwam Kumar |
 
 ---
