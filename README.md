@@ -156,43 +156,34 @@ Open the notebook and run all cells.
 
 ---
 
-## 💼 Internship Project
+## 🏢 About the Internship
 
-This project was completed as part of my **Data Analytics Internship** at **Decode Labs**, where I worked on real-world datasets to strengthen practical data analysis skills.
+This project was completed as part of a **Data Analytics Internship at Decode Labs**. The internship focuses on building real-world data skills through hands-on projects covering data cleaning, analysis, visualization, and reporting.
 
----
-
-## 👨‍💻 Author
-
----
-
-# 👤 Author
-
-## **Shiwam Kumar**
-
-**Data Analytics Intern @ Decode Labs**
-
-<p align="left">
-  <a href="https://github.com/Shiwam-26">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/your-linkedin-profile">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
-  <a href="https://your-portfolio-link.com">
-    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
+| Detail | Info |
+|---|---|
+| **Organization** | Decode Labs |
+| **Role** | Data Analytics Intern |
+| **Project No.** | Project 1 of the Internship |
+| **Intern** | Shiwam Kumar |
 
 ---
 
-⭐ **If you found this project helpful, please consider giving it a star!**
+## 👤 Author
 
-© **2026 Shiwam Kumar** | **Decode Labs Internship**
+**Shiwam Kumar**
+Data Analytics Intern @ Decode Labs
 
+[![GitHub](https://img.shields.io/badge/GitHub-Shiwam--26-181717?style=flat-square&logo=github)](https://github.com/Shiwam-26)
+[![Email](https://img.shields.io/badge/Email-shiwam808460@gmail.com-E040D0?style=flat-square)](mailto:shiwam808460@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=flat-square)](https://github.com/Shiwam-26/shiwam-portfolio)
+
+---
+
+<div align="center">
+
+**⭐ If this project helped you, drop a star!**
+
+© 2026 Shiwam Kumar | Decode Labs Internship
+
+</div>
